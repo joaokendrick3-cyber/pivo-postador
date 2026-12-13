@@ -324,7 +324,7 @@ def medir_testes(agenda, postados, agora):
     med = postados.setdefault("_medidas", {})
     mudou = False
     for camp in campeonatos():
-        if camp["nome"] in postados.get("_finais", {}):
+        if "disputas" in camp or camp["nome"] in postados.get("_finais", {}):
             continue
         for it in testes_do_campeonato(camp, agenda):
             est = postados.get(it["id"], {}).get("ig")
@@ -349,7 +349,7 @@ def escolher_finais(agenda, postados, agora):
     mudou = False
     for camp in campeonatos():
         nome = camp["nome"]
-        if nome in postados.get("_finais", {}) or agora < datetime.fromisoformat(camp["avaliar_apos"]):
+        if "disputas" in camp or nome in postados.get("_finais", {}) or agora < datetime.fromisoformat(camp["avaliar_apos"]):
             continue
         med = postados.setdefault("_medidas", {})
         cand = {}
@@ -390,6 +390,44 @@ def escolher_finais(agenda, postados, agora):
     return mudou
 
 
+# ---- disputas de versões (13/12): campeonato com "disputas": cada uma tem um horário e 2 ou mais versões DO MESMO corte.
+# As versões saem como teste ~25 h antes; 20 min antes do horário o robô mede views e curtidas e posta só a melhor.
+DECIDIR_ANTES_MIN = 20
+
+
+def decidir_disputas(agenda, postados, agora):
+    mudou = False
+    por_id = {i["id"]: i for i in agenda}
+    for camp in campeonatos():
+        for d in camp.get("disputas", []):
+            chave = f"{camp['nome']}:{d['nome']}"
+            if chave in postados.get("_finais", {}) or agora < datetime.fromisoformat(d["quando"]) - timedelta(minutes=DECIDIR_ANTES_MIN):
+                continue
+            med = {}
+            for base in d["ids"]:
+                est = postados.get(base + "-trial", {}).get("ig")
+                if not est or DRY_RUN:
+                    continue
+                try:
+                    v, c = metricas_do_reel(est["media_id"])
+                    med[base] = {"views": v, "curtidas": c, "idade_h": round((agora - datetime.fromisoformat(est["em"])).total_seconds() / 3600, 1)}
+                except Exception as e:  # noqa: BLE001
+                    print("disputa sem medida:", base, str(e)[:100], flush=True)
+            # empate ou sem medida: vale a 1ª versão da lista
+            melhor = max(d["ids"], key=lambda b: (med.get(b, {}).get("views", -1), med.get(b, {}).get("curtidas", -1), -d["ids"].index(b)))
+            if melhor + "-trial" not in por_id:
+                continue
+            postados.setdefault("_medidas", {}).update(med)
+            postados.setdefault("_finais", {})[chave] = {
+                "escolhido_em": agora.isoformat(), "medidas": med, "redes": ["ig", "fb"],
+                "itens": [{"base": melhor, "quando": d["quando"]}],
+                "perdedores": [b for b in d["ids"] if b != melhor],
+                "cancelados": [b + "-trial" for b in d["ids"] if b not in med]}
+            print("DISPUTA", chave, "venceu", melhor, med, flush=True)
+            mudou = True
+    return mudou
+
+
 def itens_finais(agenda, postados):
     """Os vencedores viram itens normais da agenda (reel de verdade, só Instagram, sem teste extra)."""
     por_id = {i["id"]: i for i in agenda}
@@ -399,7 +437,7 @@ def itens_finais(agenda, postados):
             it = por_id.get(e["base"] + "-trial")
             if not it:
                 continue
-            real = {**it, "id": e["base"] + "-final", "quando": e["quando"], "redes": ["ig"], "sem_trial": True}
+            real = {**it, "id": e["base"] + "-final", "quando": e["quando"], "redes": f.get("redes", ["ig"]), "sem_trial": True}
             real.pop("trial", None)
             real.pop("graduar", None)
             extra.append(real)
@@ -408,12 +446,14 @@ def itens_finais(agenda, postados):
 
 def arquivos_em_uso(agenda, postados):
     """Vídeos e capas ainda necessários: de itens que faltam postar e dos testes de campeonatos ainda sem decisão."""
-    em_campeonato = [c for c in campeonatos() if c["nome"] not in postados.get("_finais", {})]
+    decididos = postados.get("_finais", {})
+    em_campeonato = [c for c in campeonatos() if "disputas" not in c and c["nome"] not in decididos]
+    em_disputa = {b + "-trial" for c in campeonatos() for d in c.get("disputas", []) if f"{c['nome']}:{d['nome']}" not in decididos for b in d["ids"]}
     usados = set()
     for it in agenda:
         est = estado_do_item(postados, it["id"])
         falta = any(r not in est for r in redes_do_item(it)) or not redes_do_item(it)
-        candidato = it.get("trial") and any(it["id"].startswith(c["prefixo"]) for c in em_campeonato)
+        candidato = it.get("trial") and (it["id"] in em_disputa or any(it["id"].startswith(c["prefixo"]) for c in em_campeonato))
         if falta or candidato:
             for k in ("video", "capa"):
                 if it.get(k):
@@ -568,6 +608,7 @@ def rodada():
     try:  # campeonatos: mede os testes com 24 h no ar e, na data de avaliação, escolhe os melhores para postar de verdade
         mudou = medir_testes(agenda, postados, agora)
         mudou = escolher_finais(agenda, postados, agora) or mudou
+        mudou = decidir_disputas(agenda, postados, agora) or mudou
         # os finais recém-decididos ainda não estavam na agenda desta rodada: sem isto a limpeza apagava o vídeo deles (bug de 29/10 que parou o robô)
         ids = {i["id"] for i in agenda}
         agenda = agenda + [x for x in itens_finais(agenda, postados) if x["id"] not in ids]
