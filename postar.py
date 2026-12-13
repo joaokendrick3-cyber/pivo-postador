@@ -467,6 +467,11 @@ def limpar_arquivos_sem_uso(agenda, postados):
     if DRY_RUN or os.environ.get("GITHUB_ACTIONS") != "true":
         return False
     usados = arquivos_em_uso(agenda, postados)
+    # a agenda em memória pode estar velha: um git pull no meio da rodada traz vídeos novos junto com a agenda nova,
+    # e sem reler o disco a limpeza apagava tudo que tinha acabado de chegar (bug de 13/12: sumiram 24 cortes)
+    f = PASTA / "agenda.json"
+    if f.exists():
+        usados |= arquivos_em_uso(json.loads(f.read_text(encoding="utf-8")), postados)
     apagou = False
     for sub in ("videos", "capas"):
         for arq in (PASTA / sub).glob("*"):
