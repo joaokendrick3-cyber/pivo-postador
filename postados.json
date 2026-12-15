@@ -2182,6 +2182,16 @@
    "curtidas": 3,
    "medido_em": "2026-10-30T22:31:53.525679+00:00",
    "idade_h": 24.1
+  },
+  "ek01a": {
+   "views": 133,
+   "curtidas": 1,
+   "idade_h": 25.7
+  },
+  "ek01b": {
+   "views": 133,
+   "curtidas": 1,
+   "idade_h": 24.9
   }
  },
  "rt06-trial": {
@@ -2633,6 +2643,35 @@
     "rs23",
     "rs14",
     "rs16"
+   ],
+   "cancelados": []
+  },
+  "ek:01": {
+   "escolhido_em": "2026-12-15T15:40:45.537544+00:00",
+   "medidas": {
+    "ek01a": {
+     "views": 133,
+     "curtidas": 1,
+     "idade_h": 25.7
+    },
+    "ek01b": {
+     "views": 133,
+     "curtidas": 1,
+     "idade_h": 24.9
+    }
+   },
+   "redes": [
+    "ig",
+    "fb"
+   ],
+   "itens": [
+    {
+     "base": "ek01a",
+     "quando": "2026-12-15T16:00:00+00:00"
+    }
+   ],
+   "perdedores": [
+    "ek01b"
    ],
    "cancelados": []
   }
