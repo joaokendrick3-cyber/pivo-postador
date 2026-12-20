@@ -2532,6 +2532,16 @@
    "views": 116,
    "curtidas": 0,
    "idade_h": 25.7
+  },
+  "kb09a": {
+   "views": 128,
+   "curtidas": 4,
+   "idade_h": 25.7
+  },
+  "kb09b": {
+   "views": 128,
+   "curtidas": 4,
+   "idade_h": 24.9
   }
  },
  "rt06-trial": {
@@ -3563,6 +3573,35 @@
    ],
    "perdedores": [
     "kb08b"
+   ],
+   "cancelados": []
+  },
+  "kb:09": {
+   "escolhido_em": "2026-12-20T15:40:45.496296+00:00",
+   "medidas": {
+    "kb09a": {
+     "views": 128,
+     "curtidas": 4,
+     "idade_h": 25.7
+    },
+    "kb09b": {
+     "views": 128,
+     "curtidas": 4,
+     "idade_h": 24.9
+    }
+   },
+   "redes": [
+    "ig",
+    "fb"
+   ],
+   "itens": [
+    {
+     "base": "kb09a",
+     "quando": "2026-12-20T16:00:00+00:00"
+    }
+   ],
+   "perdedores": [
+    "kb09b"
    ],
    "cancelados": []
   }
