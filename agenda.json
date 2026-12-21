@@ -4551,11 +4551,35 @@
   "legenda": "Salário mínimo de 2027: a sua hora de trabalho vale R$ 7,92. Convertemos o preço da ceia em horas de serviço.\n\nA conta:\nSalário mínimo anunciado para 2027: R$ 1.743\nJornada de 44 horas por semana: 220 horas por mês\nR$ 1.743 ÷ 220 = R$ 7,92 por hora\n\nQuanto custa em horas:\n1 kg de peru (R$ 31,71): 4 horas\n1 kg de bacalhau (R$ 153,83): quase 19 horas e meia, uns dois dias e meio de serviço\nCeia para 8 pessoas (R$ 591): quase 75 horas, perto de duas semanas\n\nE o INSS ainda leva 7,5% de quem ganha o mínimo. Na mão, a hora fica em R$ 7,33.\n\nQuantas horas de trabalho custou a sua ceia este ano?\n\nManda pra quem vai pagar o bacalhau. Segue o PIVÔ: amanhã, quanto rendem mil reais em 2027.\n\nFontes: Ministério do Planejamento e Orçamento (salário mínimo de 2027 anunciado em dezembro de 2026, decreto ainda não publicado em 20/12), Neogrid (preços por notas fiscais, novembro de 2026), InfoPrice (ceia de 16 itens, coleta de 23 a 29/11/2026), Portaria Interministerial MPS/MF nº 13/2026 (tabela do INSS). Conta do PIVÔ.\n\n#salariominimo #salariominimo2027 #horadetrabalho #ceiadenatal #economia"
  },
  {
+  "id": "rl96",
+  "tipo": "reel",
+  "quando": "2026-12-29T12:00:00+00:00",
+  "video": "videos/rl96.mp4",
+  "capa": "capas/rl96.jpg",
+  "legenda": "Boletim Focus: o mercado piorou as projeções para 2027. PIB de 0,7%, inflação de 5,32%, Selic de 13% e dólar a R$ 5,50.\n\nO que mudou em um mês no Focus de 11/12/2026 (mediana das projeções para 2027):\nPIB: de 1,02% para 0,70%\nIPCA: de 5,00% para 5,32%, acima do teto da meta (4,5%)\nSelic no fim de 2027: de 12,75% para 13%\nDólar no fim de 2027: de R$ 5,45 para R$ 5,50\n\nO mercado erra? Às vezes, e bastante. Mas o Banco Central acompanha essas expectativas de perto quando decide os juros. Projeção não é promessa, é o retrato do que os economistas pensam hoje.\n\nVocê está planejando 2027 com que número na cabeça?\n\nManda pra quem está planejando 2027 no otimismo. Segue o PIVÔ: amanhã, o que mais subiu em 2026.\n\nFonte: Banco Central, Focus Relatório de Mercado de 11/12/2026 (divulgado em 14/12/2026).\n\n#boletimfocus #selic #inflacao #pib2027 #dolar"
+ },
+ {
+  "id": "rl99",
+  "tipo": "reel",
+  "quando": "2027-01-01T12:00:00+00:00",
+  "video": "videos/rl99.mp4",
+  "capa": "capas/rl99.jpg",
+  "legenda": "Poupança, Tesouro Selic ou CDB: quanto R$ 1.000 deixam em 2027 numa simulação com a Selic a 13,75% o ano todo.\n\nA conta em 12 meses:\nPoupança (0,5% ao mês + TR, rendimento de dezembro de 0,62% ao mês): R$ 1.077, sem imposto\nTesouro Selic: R$ 1.137,50 no bruto, menos 17,5% de IR sobre o ganho = R$ 1.113\nCDB a 100% do CDI: o mesmo R$ 1.113, se o CDI ficar igual à Selic\n\nO IR da renda fixa cai com o tempo: 22,5% até 6 meses, 20% até 1 ano, 17,5% até 2 anos e 15% depois disso. A poupança não paga IR, mas com a Selic acima de 8,5% ela fica presa em 0,5% ao mês mais a TR.\n\nIsso é uma simulação, não recomendação de investimento. A Selic pode mudar ao longo do ano e cada produto tem regras e garantias próprias.\n\nOnde está o seu dinheiro parado hoje?\n\nManda pra quem deixa tudo na poupança. Segue o PIVÔ: amanhã, para onde vai o 13º.\n\nFontes: Banco Central (regra da poupança, Lei 12.703/2012, e remuneração de dezembro de 2026, série 195), Lei 11.033/2004 (tabela regressiva do IR), Tesouro Direto e B3 (taxa de custódia do Tesouro Selic isenta até R$ 10 mil), Copom (Selic de 13,75% em 9/12/2026). Conta do PIVÔ.\n\n#poupanca #tesouroselic #cdb #rendafixa #investimentos"
+ },
+ {
   "id": "rl100",
   "tipo": "reel",
   "quando": "2027-01-03T12:00:00+00:00",
   "video": "videos/rl100.mp4",
   "capa": "capas/rl100.jpg",
   "legenda": "13º salário de 2026: R$ 399 bilhões entraram na economia, média de R$ 3.720 por pessoa.\n\nParece muito, e é: quase 3% do PIB, dividido entre 99,7 milhões de brasileiros. Só que a média esconde a diferença. O aposentado do INSS recebe em média R$ 1.964 de 13º; aposentados e pensionistas da União, R$ 11.118. No Distrito Federal a média é R$ 7.069, no Maranhão R$ 2.883.\n\nO seu 13º ficou acima ou abaixo da média?\n\nManda pra quem acha que todo mundo ganhou a média, e segue o PIVÔ: amanhã tem o cashback do imposto.\n\nFonte: DIEESE, nota à imprensa de 13/11/2026 (estimativa do 13º em 2026).\n\n#13salario #decimoterceiro #dieese #inss #economiabrasileira"
+ },
+ {
+  "id": "rl101",
+  "tipo": "reel",
+  "quando": "2027-01-02T12:00:00+00:00",
+  "video": "videos/rl101.mp4",
+  "capa": "capas/rl101.jpg",
+  "legenda": "Cashback da reforma tributária: a partir de janeiro de 2027, parte do imposto do gás, da luz e da água volta para famílias de baixa renda.\n\nQuem recebe: o responsável pela família no CadÚnico, com renda de até meio salário mínimo por pessoa e CPF regular. A inclusão é automática. No botijão de 13 kg, na energia, na água, no esgoto, no gás encanado e no telefone volta 100% da CBS, o novo imposto federal. Nas outras compras para a casa, 20%, contando as notas com CPF. Produtos do Imposto Seletivo, como cerveja, ficam de fora. A parte de estados e municípios (IBS) só começa a voltar em 2029.\n\nVocê conhece alguém que tem direito e não sabe?\n\nManda pra quem paga o gás de casa, e segue o PIVÔ: amanhã tem mais conta do bolso.\n\nFonte: Lei Complementar 214/2025, arts. 112 a 123 (planalto.gov.br).\n\n#reformatributaria #cashback #cadunico #impostos #economiabrasileira"
  }
 ]
