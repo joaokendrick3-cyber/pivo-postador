@@ -4413,5 +4413,117 @@
   "video": "videos/rl89.mp4",
   "capa": "capas/rl89.jpg",
   "legenda": "Pix para bets agora é barrado: desde 2 de outubro o banco é obrigado a travar Pix destinado a apostas de quota fixa.\n\nO que diz a Resolução BCB 597, de 30/09/2026:\nAs instituições do Pix devem impedir o processamento, a liquidação e a viabilização de transações destinadas a apostas de quota fixa.\nA exceção: transações para encerrar as operações e devolver o dinheiro aos apostadores.\nOutras duas resoluções do mesmo dia (595 e 596) levaram a mesma regra para TED e boleto.\n\nA base é a Medida Provisória 1.394, de 25/09/2026, que proíbe a exploração, a oferta e a publicidade dessas apostas no país. O Congresso ainda precisa votar a MP: o prazo foi prorrogado até 04/03/2027.\n\nE o Pix seguiu crescendo: em 4 de dezembro bateu recorde, com 330,5 milhões de transações e R$ 188,2 bilhões movimentados num dia só. O Banco Central não detalhou o motivo do recorde.\n\nVocê sabia que o banco agora tem que barrar esse Pix?\n\nManda pra quem ainda tenta pagar bet no Pix e segue o PIVÔ pra próxima regra que mexe no seu bolso.\n\nFontes: Banco Central (Resoluções BCB 595, 596 e 597 de 30/09/2026, DOU de 02/10/2026; recorde do Pix divulgado em 07/12/2026), Congresso Nacional (tramitação da MP 1.394/2026, consulta em 20/12/2026). Conteúdo informativo, sem opinião sobre a regra.\n\n#pix #bets #bancocentral #apostas #economia"
+ },
+ {
+  "id": "cr111",
+  "tipo": "carrossel",
+  "quando": "2026-12-28T14:00:00+00:00",
+  "imagens": [
+   "imagens/cr111/01.jpg",
+   "imagens/cr111/02.jpg",
+   "imagens/cr111/03.jpg",
+   "imagens/cr111/04.jpg",
+   "imagens/cr111/05.jpg",
+   "imagens/cr111/06.jpg",
+   "imagens/cr111/07.jpg",
+   "imagens/cr111/08.jpg"
+  ],
+  "legenda": "Metas financeiras de 2027 em 5 passos, com números do Brasil: 81,8% das famílias estavam endividadas em novembro de 2026 e 29,2% estavam com contas atrasadas (CNC/Peic); 85,7% dos endividados têm dívida no cartão e, em média, 29,4% da renda vai para dívidas.\n\nPasso 1: liste tudo o que você deve. Passo 2: comece pelo cartão. Passo 3: monte a reserva (a Selic está em 13,75% ao ano desde o Copom de 9/12/2026). Passo 4: olhe para a renda (o salário mínimo anunciado para 2027 é R$ 1.743, alta de 7,52%; o decreto ainda não havia sido publicado em 20/12). Passo 5: planeje com o IPCA esperado para 2027, 5,32% (Focus de 7/12): é projeção, não garantia.\n\nManda pra quem diz que em 2027 vai se organizar e ainda não escreveu nada. E segue o @pivoeconomico: amanhã, o Pix em números.\n\nFontes: CNC/Peic (nov/2026), Banco Central/Copom (9/12/2026), Boletim Focus (7/12/2026), governo federal. Foto: banco de imagens do PIVÔ.\n\n#metasfinanceiras #educacaofinanceira #dividas #2027 #pivoeconomico"
+ },
+ {
+  "id": "cr112",
+  "tipo": "carrossel",
+  "quando": "2026-12-29T14:00:00+00:00",
+  "imagens": [
+   "imagens/cr112/01.jpg",
+   "imagens/cr112/02.jpg",
+   "imagens/cr112/03.jpg",
+   "imagens/cr112/04.jpg",
+   "imagens/cr112/05.jpg",
+   "imagens/cr112/06.jpg",
+   "imagens/cr112/07.jpg",
+   "imagens/cr112/08.jpg"
+  ],
+  "legenda": "Pix em números: em 4 de dezembro de 2026 o Pix bateu recorde com 330,5 milhões de transações em um único dia e R$ 188,2 bilhões movimentados, segundo o Banco Central (divulgado em 7/12). O recorde anterior era de 319,7 milhões, em 6 de novembro: alta de cerca de 3,4%.\n\nContas do PIVÔ com esses números: 330,5 milhões ÷ 86.400 segundos = cerca de 3.825 transações por segundo (média); R$ 188,2 bilhões ÷ 330,5 milhões = cerca de R$ 569 por transação (média, puxada por valores altos). O Banco Central não detalhou o motivo do recorde.\n\nManda pra quem ainda usa dinheiro vivo no mercado e diz que Pix é complicado. E segue o @pivoeconomico: amanhã, quanto custa ter um carro em 2027.\n\nFontes: Banco Central (dados de 4/12/2026), via SBT News, Istoé e Let's Money.\n\n#pix #bancocentral #pagamentos #economia #pivoeconomico"
+ },
+ {
+  "id": "cr113",
+  "tipo": "carrossel",
+  "quando": "2026-12-30T14:00:00+00:00",
+  "imagens": [
+   "imagens/cr113/01.jpg",
+   "imagens/cr113/02.jpg",
+   "imagens/cr113/03.jpg",
+   "imagens/cr113/04.jpg",
+   "imagens/cr113/05.jpg",
+   "imagens/cr113/06.jpg",
+   "imagens/cr113/07.jpg",
+   "imagens/cr113/08.jpg"
+  ],
+  "legenda": "Quanto custa ter carro em 2027: tudo começa pelo IPVA. Em São Paulo, a alíquota é de 4% do valor venal para carro de passeio; pagando em cota única em janeiro, há 3% de desconto, e os vencimentos vão de 11 a 22/01 conforme o final da placa (tabela de valores publicada pela Sefaz-SP em 18/12/2026).\n\nExemplo do PIVÔ: carro de R$ 80 mil = IPVA de R$ 3.200; com 3% de desconto, R$ 3.104. R$ 50 mil: R$ 1.940 à vista. R$ 120 mil: R$ 4.656 à vista. O seu valor depende do valor venal do modelo. Híbridos e elétricos têm regras que as fontes descrevem de forma diferente: confira a do seu carro.\n\nO Brasil emplacou 5.208.542 veículos de janeiro a novembro de 2026 (+12,45%, Fenabrave), e 20,92% dos automóveis e comerciais leves eram eletrificados. Seguro, combustível e revisão também pesam: não há média nacional confirmada, então some as suas contas.\n\nManda pra quem vai comprar carro em 2027 e só olhou a parcela. E segue o @pivoeconomico: amanhã, a Mega da Virada.\n\nFontes: Sefaz-SP/Detran-SP (via CNN Brasil e Autoo), Fenabrave.\n\n#ipva #carro #ipva2027 #financaspessoais #pivoeconomico"
+ },
+ {
+  "id": "cr114",
+  "tipo": "carrossel",
+  "quando": "2026-12-31T14:00:00+00:00",
+  "imagens": [
+   "imagens/cr114/01.jpg",
+   "imagens/cr114/02.jpg",
+   "imagens/cr114/03.jpg",
+   "imagens/cr114/04.jpg",
+   "imagens/cr114/05.jpg",
+   "imagens/cr114/06.jpg",
+   "imagens/cr114/07.jpg",
+   "imagens/cr114/08.jpg"
+  ],
+  "legenda": "Mega da Virada: o que ninguém lê antes das 22h. As apostas simples vão até as 22h de 31/12 e o sorteio é em 1º/01/2027, às 11h. A aposta simples custa R$ 6 e a estimativa da Caixa é de prêmio acima de R$ 1 bilhão (o valor final depende da arrecadação).\n\nRegras que pouca gente lê: o prêmio principal não acumula (sem ganhador da sena, vai para a quina) e, segundo a cobertura da imprensa, 90% da premiação vai para a sena e 5% para a quina. Em 2025, seis apostas dividiram o prêmio de R$ 1,09 bilhão: R$ 181.892.881,09 para cada.\n\nConteúdo informativo: aposta é entretenimento, não investimento. Só para maiores de 18 anos; confira o regulamento oficial da Caixa.\n\nManda pra quem monta bolão todo fim de ano e nunca leu o regulamento. E segue o @pivoeconomico para mais economia explicada em 2027.\n\nFontes: Caixa, via DCI, SpaceMoney, Fast Company Brasil, O Tempo, SBT News e NSC Total.\n\n#megadavirada #loteria #caixa #jogoresponsavel #pivoeconomico"
+ },
+ {
+  "id": "cr115",
+  "tipo": "carrossel",
+  "quando": "2027-01-01T14:00:00+00:00",
+  "imagens": [
+   "imagens/cr115/01.jpg",
+   "imagens/cr115/02.jpg",
+   "imagens/cr115/03.jpg",
+   "imagens/cr115/04.jpg",
+   "imagens/cr115/05.jpg",
+   "imagens/cr115/06.jpg",
+   "imagens/cr115/07.jpg",
+   "imagens/cr115/08.jpg"
+  ],
+  "legenda": "Selic a 13,75%: vale investir ou quitar a dívida do cartão? A conta de quem tem os dois, com taxa do Banco Central.\n\nR$ 1.000 em CDB a 100% da Selic rendem cerca de R$ 110 líquidos em 12 meses (simulação: IR de 20%, sem taxas). O rotativo do cartão cobrou em média 15,19% ao mês em outubro (446% ao ano, BC), contra cerca de 1,08% ao mês da Selic: a dívida cresce quase 14 vezes mais rápido. Com R$ 10 mil aplicados e R$ 10 mil no rotativo, o saldo do mês é de −R$ 1.411. O parcelado da fatura ficou em 9,42% ao mês. O limite legal (desde jan/2024) trava os encargos em 100% da dívida original.\n\nOrdem da conta: rotativo, depois parcelado, depois investir. Taxas médias; veja a do seu cartão na fatura. Simulação educativa, não é recomendação.\n\nManda pra quem tem dinheiro parado e cartão no vermelho. E segue o @pivoeconomico para a próxima conta.\n\nFontes: Banco Central (juros de out/2026), Copom (09/12/2026).\n\n#selic #rotativo #cartaodecredito #investimentos #pivoeconomico"
+ },
+ {
+  "id": "cr116",
+  "tipo": "carrossel",
+  "quando": "2027-01-02T14:00:00+00:00",
+  "imagens": [
+   "imagens/cr116/01.jpg",
+   "imagens/cr116/02.jpg",
+   "imagens/cr116/03.jpg",
+   "imagens/cr116/04.jpg",
+   "imagens/cr116/05.jpg",
+   "imagens/cr116/06.jpg",
+   "imagens/cr116/07.jpg",
+   "imagens/cr116/08.jpg"
+  ],
+  "legenda": "13º salário 2026: R$ 399,1 bilhões entram na economia, segundo o Dieese. Veja quem recebe, quanto e o que a média faz com a dívida do cartão.\n\nO Dieese estima 99,7 milhões de pessoas e média de R$ 3.720 (estimativa, não é o valor de cada um). O total é 2,9% do PIB e cerca de 8% acima dos R$ 369,4 bi estimados em 2025. R$ 287,4 bi vão para trabalhadores empregados (72%) e R$ 111,6 bi para aposentados e pensionistas. Por setor, a média vai de R$ 5.271 (serviços) a R$ 3.165 (comércio). Um 13º de R$ 3.720 rende ~R$ 40 em um mês na Selic (13,75% a.a., simulação) e a mesma quantia em dívida no rotativo cobra ~R$ 565 de juros (15,19% ao mês, BC, out/2026).\n\nManda pra quem recebeu o 13º e ainda tem cartão no vermelho. E segue o @pivoeconomico para mais contas do dia a dia.\n\nFontes: Dieese (estimativa, nov/2026), Banco Central, Copom (09/12/2026).\n\n#13salario #dieese #economia #financaspessoais #pivoeconomico"
+ },
+ {
+  "id": "cr117",
+  "tipo": "carrossel",
+  "quando": "2027-01-03T14:00:00+00:00",
+  "imagens": [
+   "imagens/cr117/01.jpg",
+   "imagens/cr117/02.jpg",
+   "imagens/cr117/03.jpg",
+   "imagens/cr117/04.jpg",
+   "imagens/cr117/05.jpg",
+   "imagens/cr117/06.jpg",
+   "imagens/cr117/07.jpg",
+   "imagens/cr117/08.jpg"
+  ],
+  "legenda": "Retrospectiva econômica de 2026: as 9 datas que mudaram o seu bolso, cada uma com fonte.\n\n01/01: IR zero até R$ 5 mil (Lei 15.270). 18/03: Copom inicia os cortes da Selic. 16/09: Selic chega a 13,75% (−1,25 p.p. no ano). 06/11: Pix bate 319,7 milhões de transações em um dia. 27/11: desemprego em 5,1% (IBGE). 02/12: PIB cai 0,4% no 3º trimestre. 04/12: Pix bate 330,5 milhões (R$ 188,2 bi). 09/12: Copom mantém a Selic em 13,75%. 18/12: salário mínimo de 2027 anunciado em R$ 1.743 (decreto ainda não publicado em 20/12).\n\nQual dessas datas mais pesou no seu bolso? Conta nos comentários. Manda pra quem acompanha a economia do dia a dia. E segue o @pivoeconomico: em 2027 tem mais.\n\nFontes: Lei 15.270/2025, Copom/BCB, Banco Central, IBGE, Brasil de Fato.\n\n#economia2026 #selic #pix #pib #pivoeconomico"
  }
 ]
